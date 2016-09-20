@@ -29,3 +29,4 @@ Today, I was sick. I left after about 20 minutes of 1st period and didn't come b
 Today, my code wasn't uploading. I had my SBCC class so I was only in engineering for 1st, 3rd, and half of 6th. In 3rd, something was wrong with the ports and the mentors weren't able to fix it until the period was almost over, and in 6th, the same problem appeared and Mr. Harlow took over my computer to try to fix it. In 1st, I believe I worked on formatting GitHub with a wiki instead.
 
 #9/20/16:
+Today, I did stuff. I couldn't do anything in 1st period because there aren't enough working computers, in 3rd there weren't enough air tanks so I couldn't work on my arm code, and in 5th I finally got an air tank but I spent most of the period trying to get it to actually go to the high tower (it was only going halfway). In 6th, I got the code to work and I worked on the arm UI.
