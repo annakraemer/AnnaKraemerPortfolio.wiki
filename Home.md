@@ -6,3 +6,5 @@
 [Logs](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Logs)
 
 [Custom UI Code](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Custom-UI-Code)
+
+[UI Perpetual Motion Code](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/UI-Perpetual-Motion-Code)
