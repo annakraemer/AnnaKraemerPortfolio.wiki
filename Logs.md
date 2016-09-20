@@ -1,0 +1,28 @@
+#9/6/16:
+Today I got both of my programs for the perpetual motion machine and the robot arm working in the command prompt.
+
+#9/7/16:
+Today, I helped out Mr. Harlow with odd jobs around P1. I printed out stickers of the computer numbers and put them on the computers. 
+
+#9/8/16:
+Today, I helped Mr. Harlow again and tried to help some of my friends who were behind. I wasn't able to help them too much because it was too advanced for me and I had to get a mentor for them. 
+
+#9/9/16:
+Today, I was able to help Sophia copy code from GitHub into her documents folder (the one thing I know how to do yay!). I also started playing with the SceneSetup code with Kenyon. We want to eventually make either Pacman or Flappy Bird
+
+#9/12/16:
+Today, I wasn't able to do very much programming because I couldn't come to my flex periods and I was really tired. I mostly watched Kenyon and tried to understand what he was doing.
+
+#9/13/16:
+Today, I finished writing my performance review and my UI code. I started working on a new code for UI in which I create my own scene. It's scary, but I think I'm understanding it the more I look at it. 
+
+#9/14/16:
+Today, I wasn't in Engineering very long because I had to go to my SBCC class. Also, my code wasn't uploading and I wasn't able to get it to work the whole rest of the day. I asked a couple mentors and Mr. Harlow and they weren't able to figure it out for a while either. I think they finally said that there wasn't technically anything wrong with it.
+
+#9/15/16:
+Today, I had my performance review with Ian which went pretty well. I went to my math class for the first part of 6th period because I had to do test corrections and then I worked on my UI with the perpetual motion machine.
+
+#9/16/16:
+Today, I was sick. I left after about 20 minutes of 1st period and didn't come back to school until halfway through 5th period. When I was working, I started making UI code for the arm because I had finished my perpetual motion machine code fairly quickly. 
+
+#9/19/16:
