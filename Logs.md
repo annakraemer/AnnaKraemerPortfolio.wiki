@@ -26,3 +26,6 @@ Today, I had my performance review with Ian which went pretty well. I went to my
 Today, I was sick. I left after about 20 minutes of 1st period and didn't come back to school until halfway through 5th period. When I was working, I started making UI code for the arm because I had finished my perpetual motion machine code fairly quickly. 
 
 #9/19/16:
+Today, my code wasn't uploading in 6th period. I had my SBCC class so I was only in engineering for 1st, 3rd, and half of 6th. In 3rd, something was wrong with the ports and the mentors weren't able to fix it until the period was almost over, and in 6th, the same problem appeared and Mr. Harlow took over my computer to try to fix it. In 1st, I believe I worked on formatting GitHub with a wiki instead.
+
+#9/20/16:
