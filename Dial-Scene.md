@@ -57,7 +57,9 @@ function DialScene() {
   
   ///////////////////////////////// BUTTON SUB FUNCTIONS //////////////////////////////////
 
-DialScene.prototype.speedAction = function() {
-  console.log ("speed action")
+DialScene.prototype.speedAction = function(dialValue) {
+  var positionValue = dialValue;
+  console.log ("value = " + positionValue);
+  manager.change(ROBOTARM.master.value.stepperPosition ,positionValue);
 }
 ```
