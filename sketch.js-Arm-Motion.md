@@ -1,3 +1,5 @@
+Updated 9/23/16 5th period
+
 ```javascript
 'use strict'; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
 
