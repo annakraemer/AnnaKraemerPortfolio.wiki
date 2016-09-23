@@ -32,4 +32,9 @@ Today, my code wasn't uploading. I had my SBCC class so I was only in engineerin
 Today, I did stuff. I couldn't do anything in 1st period because there aren't enough working computers, in 3rd there weren't enough air tanks so I couldn't work on my arm code, and in 5th I finally got an air tank but I spent most of the period trying to get it to actually go to the high tower (it was only going halfway). In 6th, I got the code to work and I worked on the arm UI.
 
 #9/21/16:
+I had my SBCC class so I was only in Engineering for 1st (homeroom/group therapy) and 3rd where I finished my code then had to leave for the class.
+
+#9/22/16:
 "I attempted to fix my entire life" -Jennifer. That was basically me in 6th period when my stupid code would refuse to work whatsoever for the entire period. It was all done the day before so I don't know what happened but it spent the entire period acting up. It was great.
+
+#9/23/16:
