@@ -6,7 +6,7 @@ Updated 9/20/16
 //////////////////////////////////////////////////////////
 //                      Arm Code                        //
 //                     by Anna Kraemer                  //
-//                   September 20, 2016                 //
+//                   September 23, 2016                 //
 //////////////////////////////////////////////////////////
 
 "use strict"; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
@@ -144,6 +144,19 @@ function Arm() {
 									'rect'); // shape
   this.addActor(this.moveToLowerTower); // Adds button "actor" to the scene
   
+   //This button moves to a dial scene
+  this.changePosition = new TextButton(
+                                    windowWidth*0.8 - 100, // x position
+									windowHeight*0.7 - 50, // y position
+									200, // width of button
+									100, // height of button
+									"pink", // color of button
+									"Change Position", // text on button
+									attrs, // text attributes
+									this.changePositionAction.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.changePosition); // Adds button "actor" to the scene
+  
   }
   
   _inherits(Arm, Scene); // NECESSARY, DO NOT FORGET - PUT AT END OF CONSTRUCTOR
@@ -203,5 +216,11 @@ Arm.prototype.moveToHighTowerAction = function() {
 Arm.prototype.moveToLowerTowerAction = function() {
   console.log ("low tower")
   ROBOTARM.master.events.moveToLowerTower();
+}
+
+// Goes to dial scene
+Arm.prototype.changePositionAction = function() {
+  console.log ("went to dial scene")
+  stage.transitionTo("DialScene")
 }
 ```
