@@ -1,6 +1,6 @@
 Scene in the UI Code with a dial
 
-Updated: 9/23/16
+Updated: 9/23/16 6th period
 
 ``` javascript
 //////////////////////////////////////////////////////////
