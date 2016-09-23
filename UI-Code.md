@@ -7,3 +7,6 @@
 [Perpetual Motion](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/UI-Perpetual-Motion-Code)
 
 [Dial Scene](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Dial-Scene)
+
+##Other
+[sketch.js Arm-Motion](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/sketch.js-Arm-Motion)
