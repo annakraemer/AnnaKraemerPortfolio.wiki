@@ -1,6 +1,11 @@
 #Month
 [September](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/September)
 
+[October](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/October)
+
+
+
+
 ##9/6/16:
 Today I got both of my programs for the perpetual motion machine and the robot arm working in the command prompt.
 
