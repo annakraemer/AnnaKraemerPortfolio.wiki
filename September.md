@@ -38,8 +38,10 @@ I had my SBCC class so I was only in Engineering for 1st (homeroom/group therapy
 "I attempted to fix my entire life" -Jennifer. That was basically me in 6th period when my stupid code would refuse to work whatsoever for the entire period. It was all done the day before so I don't know what happened but it spent the entire period acting up. It was great.
 
 #9/23/16:
+Today, I added a dial to my UI code and then didn't really have anything to do. 
 
 #9/26/16:
+Today, I
 
 #9/27/16:
 
