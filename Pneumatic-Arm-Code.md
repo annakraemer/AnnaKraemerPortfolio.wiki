@@ -1,4 +1,4 @@
-Updated 9/23/16 6th period
+Updated 9/26/16 3rd
 
 ```cpp
 //////////////////////////////////////////////////////////
@@ -56,8 +56,11 @@ namespace ROBOTARM {
 	}
 
 	void loop() {
-		 armStepper.moveToPositionInRevolutions (stepperPosition.value/100.0);
-	  
+		if (stepperPosition.changed == true){
+			dialInfo = stepperPosition.value;
+			dialInfo = dialInfo - 
+			armStepper.moveToPositionInRevolutions (dialInfo );
+		}
 	}
 
 	void events::highToLow(){
