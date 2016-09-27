@@ -41,12 +41,12 @@ I had my SBCC class so I was only in Engineering for 1st (homeroom/group therapy
 Today, I added a dial to my UI code and then didn't really have anything to do. 
 
 #9/26/16:
-Today, I
+Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and don't have anything to do. In 3rd, I added a slider to my UI of the motion machine.
 
 #9/27/16:
 
 #9/28/16:
 
-#9/29/16;
+#9/29/16:
 
 #9/30/16:
