@@ -49,11 +49,6 @@ Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and 
 
 #9/27/16:
 Finished UI:
-![home page](http://imgur.com/NdmvPOg)
-
-![](Machine control panel)
-
-![Arm control panel](http://imgur.com/JgiGsfs)
 
 #9/28/16:
 
