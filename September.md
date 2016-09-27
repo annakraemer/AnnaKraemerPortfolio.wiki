@@ -51,6 +51,8 @@ Today, I added a dial to my UI code and then didn't really have anything to do.
 
 [Custom UI Code Example](https://youtu.be/nwmG8AlYcnE)
 
+![](http://i.imgur.com/g9mwEka.jpg)
+
 #9/26/16:
 Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and don't have anything to do. In 3rd, I added a slider to my UI of the motion machine.
 
