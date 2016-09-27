@@ -31,7 +31,8 @@ Today, my code wasn't uploading. I had my SBCC class so I was only in engineerin
 #9/20/16 (Videos):
 Today, I did stuff. I couldn't do anything in 1st period because there aren't enough working computers, in 3rd there weren't enough air tanks so I couldn't work on my arm code, and in 5th I finally got an air tank but I spent most of the period trying to get it to actually go to the high tower (it was only going halfway). In 6th, I got the code to work and I worked on the arm UI.
 
-[Video of Pneumatic Arm UI code](<iframe width="560" height="315" src="https://www.youtube.com/embed/2CFIpJ8C79M" frameborder="0" allowfullscreen></iframe>)
+[Video of Pneumatic Arm UI code]
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2CFIpJ8C79M" frameborder="0" allowfullscreen></iframe>
 
 [Another video of Pneumatic Arm UI code](https://youtu.be/OLmv0jvDPbw)
 
