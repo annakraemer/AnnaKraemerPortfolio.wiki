@@ -50,6 +50,11 @@ Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and 
 #9/27/16:
 Finished UI:
 
+![](http://i.imgur.com/NdmvPOg.jpg)
+![](http://i.imgur.com/F6WUXFd.jpg)
+![](http://i.imgur.com/JgiGsfs.jpg)
+![](http://i.imgur.com/EKSkDIm.jpg)
+
 #9/28/16:
 
 #9/29/16:
