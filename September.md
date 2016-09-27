@@ -1,3 +1,6 @@
+#8/31/16:
+Figuring out how to plug things into the computer!
+
 ![](http://i.imgur.com/eiCchwV.jpg)
 
 #9/6/16:
