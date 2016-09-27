@@ -1,3 +1,5 @@
+![](http://i.imgur.com/eiCchwV.jpg)
+
 #9/6/16:
 Today I got both of my programs for the perpetual motion machine and the robot arm working in the command prompt.
 
