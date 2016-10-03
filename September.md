@@ -67,7 +67,10 @@ Finished UI:
 ![](http://i.imgur.com/EKSkDIm.jpg)
 
 #9/28/16:
+Today, I helped anyone that needed help and tried to debug my code but didn't get very far because of its annoying reverting trait.
 
 #9/29/16:
+Today, I started feeling really sick so I wasn't able to get much done.
 
 #9/30/16:
+I was sick and stayed home with the flu.
