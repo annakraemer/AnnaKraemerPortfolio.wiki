@@ -43,7 +43,7 @@ Today, I did stuff. I couldn't do anything in 1st period because there aren't en
 #9/21/16:
 I had my SBCC class so I was only in Engineering for 1st (homeroom/group therapy) and 3rd where I finished my code then had to leave for the class. In group therapy, we vandalized the whiteboard :)
 
-<a href="url"><img src="http://i.imgur.com/F722yCN.jpg" height="400" width="650" ></a>
+<a href="url"><img src="http://i.imgur.com/F722yCN.jpg" height="400" width="700" ></a>
 
 #9/22/16:
 "I attempted to fix my entire life" -Jennifer. That was basically me in 6th period when my stupid code would refuse to work whatsoever for the entire period. It was all done the day before so I don't know what happened but it spent the entire period acting up. It was great.
@@ -53,7 +53,7 @@ Today, I added a dial to my UI code and then didn't really have anything to do.
 
 [Custom UI Code Example](https://youtu.be/nwmG8AlYcnE)
 
-<a href="url"><img src="http://i.imgur.com/g9mwEka.jpg" height="400" width="650" ></a>
+<a href="url"><img src="http://i.imgur.com/g9mwEka.jpg" height="400" width="700" ></a>
 
 #9/26/16:
 Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and don't have anything to do. In 3rd, I added a slider to my UI of the motion machine.
