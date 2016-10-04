@@ -1,7 +1,7 @@
 #8/31/16:
 Figuring out how to plug things into the computer!
 
-![](http://i.imgur.com/eiCchwV.jpg)
+<a href="url"><img src="http://i.imgur.com/eiCchwV.jpg" height="500" width="400" ></a>
 
 #9/6/16:
 Today I got both of my programs for the perpetual motion machine and the robot arm working in the command prompt.
@@ -43,7 +43,7 @@ Today, I did stuff. I couldn't do anything in 1st period because there aren't en
 #9/21/16:
 I had my SBCC class so I was only in Engineering for 1st (homeroom/group therapy) and 3rd where I finished my code then had to leave for the class. In group therapy, we vandalized the whiteboard :)
 
-![](http://i.imgur.com/F722yCN.jpg)
+<a href="url"><img src="http://i.imgur.com/F722yCN.jpg" height="400" width="650" ></a>
 
 #9/22/16:
 "I attempted to fix my entire life" -Jennifer. That was basically me in 6th period when my stupid code would refuse to work whatsoever for the entire period. It was all done the day before so I don't know what happened but it spent the entire period acting up. It was great.
@@ -53,7 +53,7 @@ Today, I added a dial to my UI code and then didn't really have anything to do.
 
 [Custom UI Code Example](https://youtu.be/nwmG8AlYcnE)
 
-![](http://i.imgur.com/g9mwEka.jpg)
+<a href="url"><img src="http://i.imgur.com/g9mwEka.jpg" height="400" width="650" ></a>
 
 #9/26/16:
 Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and don't have anything to do. In 3rd, I added a slider to my UI of the motion machine.
@@ -61,10 +61,10 @@ Today, I helped Allyse, Jennifer, and Ixchel with UI code because I'm ahead and 
 #9/27/16:
 Finished UI:
 
-![](http://i.imgur.com/NdmvPOg.jpg)
-![](http://i.imgur.com/F6WUXFd.jpg)
-![](http://i.imgur.com/JgiGsfs.jpg)
-![](http://i.imgur.com/EKSkDIm.jpg)
+<a href="url"><img src="http://i.imgur.com/NdmvPOg.jpg" height="400" width="700" ></a>
+<a href="url"><img src="http://i.imgur.com/F6WUXFd.jpg" height="400" width="700" ></a>
+<a href="url"><img src="http://i.imgur.com/JgiGsfs.jpg" height="400" width="700" ></a>
+<a href="url"><img src="http://i.imgur.com/EKSkDIm.jpg" height="400" width="700" ></a>
 
 #9/28/16:
 Today, I helped anyone that needed help and tried to debug my code but didn't get very far because of its annoying reverting trait.
