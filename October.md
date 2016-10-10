@@ -12,3 +12,6 @@ Today, I added an admin button and an info button to my code. The UI seems to wo
 #10/7/16: DPEA Trip
 
 #10/8/16: DPEA Trip
+
+#10/10/16:
+Today, I started working on Game 13 with Allyse and Sophia. We picked this game and Game 7 to work on this year because Game 13 doesn't have too much to do and Game 7 is really cool.
