@@ -24,5 +24,21 @@ Today, I was able to get the fishytank to generally work, and Allyse and I were 
 Today, we had Group Therapy first and then I had 3rd period. In 3rd, I tested to make sure that the code was still available from yesterday, because we hadn't had time/figured out how to back up our work on GitHub and it's just kinda sitting on the tablet for now.
 
 #10/13/16:
+Today, I worked on the hardware with Allyse and we created a couple events. The original code had no events whatsoever, which isn't good, so we spent some time doing that.
 
 #10/14/16:
+Today, I finished the hardware for the Fishy Tank and the Magnetic Vortex. Mr. Harlow got some water for the vortex so we could actually see it and I had fun showing it off to people. We also tried to fix the hardware and the wiring. The wiring is really messed up.
+
+#10/17/16:
+Today, we finally figured out how to back up our code to GitHub. Before, we had just been working off of the tablet, which wasn't really working that well. What happened was we got fed up with the tablet update, which effectively messed up all of our code and kinda the hardware too so we transferred everything over to the second tablet. We made the second tablet the master and the original tablet the slave.
+
+#10/18/16:
+I was absent
+
+#10/19/16:
+Today, we had Senior Activities in the morning and then 5th period. I worked on troubleshooting the sketch file on the UI and actually got it working. It made me really happy and feeling accomplished because I wrote it myself, saving only a bit of the old code.
+
+#10/20/16:
+Today, I mostly had the UI running, which is a really good start. I also started writing another new scene for the UI called SwishyBoats that's supposed to interact with the Swishy Boats.
+
+#10/21/16:
