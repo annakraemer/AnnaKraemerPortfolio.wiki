@@ -17,6 +17,8 @@ Today, I officially finished all of my code for the Pneumatic Arm and the Perpet
 #10/10/16:
 Today, I started working on Game 13 with Allyse and Sophia. We picked this game and Game 7 to work on this year because Game 13 doesn't have too much to do and Game 7 is really cool. All I really did today was clone the existing code onto the tablet, read all of it, and see what the state of the UI is.
 
+![](https://camo.githubusercontent.com/8490aa72687d3d456c57cc7c0ef987463d7e5eb3/687474703a2f2f692e696d6775722e636f6d2f4f473038424f4c2e6a7067)
+
 #10/11/16:
 Today, I was able to get the fishytank to generally work, and Allyse and I were also able to get the MagneticVortex working. I was really proud of myself. We've decided to start work with the hardware code, then move on to the UI as the hardware code itself isn't really working either (though the UI is in a horrible state and we'll probably have to scrap the majority of it).
 
