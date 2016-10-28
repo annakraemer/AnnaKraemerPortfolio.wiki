@@ -5,4 +5,6 @@
 
 [Logs](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Logs)
 
-[UI Code](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/UI-Code)
+[UI Code for Console 13]()
+
+[Practice UI Code](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/UI-Code)
