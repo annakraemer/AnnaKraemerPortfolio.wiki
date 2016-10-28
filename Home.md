@@ -3,9 +3,7 @@
 
 ##Table of Contents
 
-###These are my daily logs for Engineering Academy
-
-[Logs](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Logs)
+###These are my daily [logs](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/Logs) for DPEA
 
 ###This is my UI Code that I had to write from scratch. I'm really proud of it and my progress with it.
 
