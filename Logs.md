@@ -5,4 +5,4 @@
 
 [November 2016](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/November-2016)
 
-[December 2016]()
+[December 2016](https://github.com/annakraemer/AnnaKraemerPortfolio/wiki/December-2016)
