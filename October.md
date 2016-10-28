@@ -42,3 +42,18 @@ Today, we had Senior Activities in the morning and then 5th period. I worked on 
 Today, I mostly had the UI running, which is a really good start. I also started writing another new scene for the UI called SwishyBoats that's supposed to interact with the Swishy Boats.
 
 #10/21/16:
+Today, I worked on my SwishyBoats page.
+
+#10/24/16:
+Today, I did some hardware fixing with the sensors, then more UI.
+
+#10/25/16:
+Today, I did UI.
+
+#10/26/16:
+Today, I did UI.
+
+#10/27/16:
+Today, I attempted to help with the hardware and worked on UI.
+
+#10/28/16:
